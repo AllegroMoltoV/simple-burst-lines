@@ -1,1 +1,10 @@
-{"name": "シンプル集中線 / Simple Burst Lines", "os": ["windows", "linux"]}
+{
+  "name": "シンプル集中線 / Simple Burst Lines",
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}
